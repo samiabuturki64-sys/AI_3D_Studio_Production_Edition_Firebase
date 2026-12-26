@@ -1,0 +1,13 @@
+{
+  "name": "AI 3D Studio",
+  "description": "Generate, store, preview, and export real GLB 3D assets through Firebase Cloud Functions and a server-side 3D generation provider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "TEXT_TO_3D",
+    "IMAGE_TO_3D",
+    "GLB_VIEWER",
+    "FIREBASE_CLOUD_STORAGE",
+    "USER_QUOTAS",
+    "GLTF_FBX_EXPORT"
+  ]
+}
